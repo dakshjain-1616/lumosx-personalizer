@@ -1,0 +1,38 @@
+[
+  {
+    "timestamp": "2026-03-23T12:25:40.614724+00:00",
+    "name": "John",
+    "interest": "Artificial Intelligence",
+    "script": "Welcome, John! Your passion for Artificial Intelligence is what makes you unique. This intro was crafted just for you — let's create magic!",
+    "video_path": "outputs/john_10d88e.mp4",
+    "job_id": "mock-1d825cc5",
+    "mock": true,
+    "elapsed_ms": 6440.8,
+    "tokens_used": 34,
+    "model": "mock:google/gemini-2.5-flash"
+  },
+  {
+    "timestamp": "2026-03-23T12:25:46.585513+00:00",
+    "name": "Sarah",
+    "interest": "Music Production",
+    "script": "Welcome, Sarah! Your passion for Music Production is what makes you unique. This intro was crafted just for you — let's create magic!",
+    "video_path": "outputs/sarah_e9afce.mp4",
+    "job_id": "mock-9708b27b",
+    "mock": true,
+    "elapsed_ms": 5970.5,
+    "tokens_used": 33,
+    "model": "mock:google/gemini-2.5-flash"
+  },
+  {
+    "timestamp": "2026-03-23T12:25:52.472975+00:00",
+    "name": "Alex",
+    "interest": "Photography",
+    "script": "Welcome, Alex! Your passion for Photography is what makes you unique. This intro was crafted just for you — let's create magic!",
+    "video_path": "outputs/alex_24a28e.mp4",
+    "job_id": "mock-63619863",
+    "mock": true,
+    "elapsed_ms": 5886.9,
+    "tokens_used": 31,
+    "model": "mock:google/gemini-2.5-flash"
+  }
+]
